@@ -1,0 +1,95 @@
+{
+  "esp1": {
+    "pothole": {
+      "detected": false,
+      "depth": 0.0,
+      "totalCount": 0,
+      "currentDistance": 12.0,
+      "baseline": 12.0
+    },
+    "streetLights": {
+      "isOn": false,
+      "brightness": 0,
+      "ldrValue": 0,
+      "controlMode": "auto"
+    },
+    "gps": {
+      "lat": 0,
+      "lng": 0,
+      "speed": 0,
+      "altitude": 0,
+      "satellites": 0,
+      "fixed": false
+    },
+    "status": {
+      "online": false,
+      "lastUpdate": 0,
+      "freeHeap": 0
+    }
+  },
+  "esp2": {
+    "dustbin": {
+      "fillPercent": 0,
+      "distance": 0,
+      "status": "Empty",
+      "lidOpen": false,
+      "personDetected": false,
+      "lidControlMode": "auto"
+    },
+    "gas": {
+      "value": 0,
+      "level": 0,
+      "status": "Normal"
+    },
+    "water": {
+      "floatHigh": false,
+      "alertCount": 0
+    },
+    "status": {
+      "online": false,
+      "lastUpdate": 0,
+      "freeHeap": 0
+    }
+  },
+  "controls": {
+    "led": false,
+    "relay": false,
+    "buzzer": false
+  },
+  "potholes": {
+    "sample_pothole_1": {
+      "lat": 17.385,
+      "lng": 78.4867,
+      "depth": 8.5,
+      "severity": "warning",
+      "status": "pending",
+      "source": "sensor",
+      "location": "Main Road Km 3",
+      "timestamp": 1740000000
+    },
+    "sample_pothole_2": {
+      "lat": 17.383,
+      "lng": 78.489,
+      "depth": 15.2,
+      "severity": "critical",
+      "status": "pending",
+      "source": "sensor",
+      "location": "School Road Junction",
+      "timestamp": 1740001000
+    },
+    "sample_pothole_3": {
+      "lat": 17.387,
+      "lng": 78.485,
+      "depth": 4.1,
+      "severity": "minor",
+      "status": "pending",
+      "source": "manual",
+      "location": "Temple Street",
+      "timestamp": 1740002000
+    }
+  },
+  "test": {
+    "esp1": "",
+    "esp2": ""
+  }
+}
